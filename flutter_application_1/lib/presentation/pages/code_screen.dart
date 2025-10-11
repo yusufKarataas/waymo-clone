@@ -63,7 +63,7 @@ class _CodeScreenState extends State<CodeScreen> {
                       border: OutlineInputBorder(
                         borderSide: BorderSide(
                           width: 3,
-                          color: AppColors.primary,
+                          color: AppColors.surface,
                         ),
                         borderRadius: BorderRadius.circular(10),
                       ),

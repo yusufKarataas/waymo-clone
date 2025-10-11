@@ -8,4 +8,5 @@ class AppColors {
   static const Color buttonColor = Color(0xFF007BFF);
   static const Color textColor = Color.fromARGB(255, 116, 116, 116);
   static const Color background2 = Color(0xffe8ecf0);
+  static const Color cardColor = Color(0xfff5f7f9);
 }
