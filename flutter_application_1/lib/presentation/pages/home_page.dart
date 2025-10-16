@@ -4,6 +4,7 @@ import 'package:flutter_application_1/core/constants/padding_constants.dart';
 import 'package:flutter_application_1/core/theme/colors.dart';
 import 'package:flutter_application_1/core/utils/extensions/context_extension.dart';
 import 'package:flutter_application_1/presentation/widgets/custom_card.dart';
+import 'package:flutter_application_1/presentation/widgets/text_with_button.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});
@@ -40,6 +41,21 @@ class _HomePageState extends State<HomePage> {
             Image.asset("assets/car.png", width: context.screenWidth * 0.6),
             SizedBox(height: context.screenHeight * 0.02),
             CustomCard(),
+            SizedBox(height: context.screenHeight * 0.02),
+            TextWithButton(),
+            SizedBox(height: context.screenHeight * 0.1),
+            Text(
+              "More about Waymo",
+              style: TextStyle(
+                color: AppColors.primary,
+                fontSize: FontSizes.extraLarge,
+                fontWeight: FontWeight.w500,
+              ),
+            ),
+            TextWithButton(
+              subtitle:
+                  "Enter it now to ride in one of our active serive areas",
+            ),
           ],
         ),
       ),

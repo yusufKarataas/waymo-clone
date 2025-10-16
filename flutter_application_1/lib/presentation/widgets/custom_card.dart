@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_application_1/core/constants/font_sizes.dart';
 import 'package:flutter_application_1/core/theme/colors.dart';
 import 'package:flutter_application_1/core/utils/extensions/context_extension.dart';
 
@@ -29,7 +30,11 @@ class _CustomCardState extends State<CustomCard> {
           children: [
             Text(
               "Try us out in other places",
-              style: TextStyle(color: AppColors.primary),
+              style: TextStyle(
+                color: AppColors.primary,
+                fontSize: FontSizes.medium,
+                fontWeight: FontWeight.w500,
+              ),
             ),
             Text(
               "Stay tuned for updates as we expand",
